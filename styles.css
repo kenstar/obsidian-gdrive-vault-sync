@@ -1,0 +1,142 @@
+.gdrive-sync-auth-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gdrive-sync-code-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background-color: var(--background-secondary);
+}
+
+.gdrive-sync-user-code {
+  font-family: var(--font-monospace);
+  font-size: 1.5em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  user-select: all;
+}
+
+.gdrive-sync-auth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+  max-width: 100%;
+}
+
+.gdrive-sync-auth-actions button,
+.gdrive-sync-guide-step button {
+  max-width: 100%;
+  white-space: normal;
+  height: auto;
+}
+
+.gdrive-sync-status-line {
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+.gdrive-sync-status-error {
+  color: var(--text-error);
+}
+
+.gdrive-sync-log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.gdrive-sync-log-run {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  background-color: var(--background-secondary);
+}
+
+.gdrive-sync-log-header {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.gdrive-sync-log-summary {
+  font-size: 0.85em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.gdrive-sync-log-items {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.85em;
+}
+
+.gdrive-sync-log-item-error {
+  color: var(--text-error);
+}
+
+.gdrive-sync-textarea {
+  width: 100%;
+  min-height: 90px;
+  font-family: var(--font-monospace);
+}
+
+.gdrive-sync-guide-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gdrive-sync-guide-step {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  background-color: var(--background-secondary);
+}
+
+.gdrive-sync-section-title {
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.gdrive-sync-guide-step .gdrive-sync-section-title {
+  margin: 0 0 6px 0;
+}
+
+.gdrive-sync-guide-step p {
+  margin: 0 0 8px 0;
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+.gdrive-sync-callout {
+  border-left: 3px solid var(--interactive-accent);
+  border-radius: 4px;
+  padding: 8px 12px;
+  background-color: var(--background-secondary);
+  font-size: 0.9em;
+}
+
+.gdrive-sync-callout p {
+  margin: 4px 0 0 0;
+}
+
+.gdrive-sync-transfer-textarea {
+  width: 100%;
+  min-height: 84px;
+  font-family: var(--font-monospace);
+  font-size: 0.85em;
+}
+
+.gdrive-sync-hidden-input {
+  display: none;
+}
